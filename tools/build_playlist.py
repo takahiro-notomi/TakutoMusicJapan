@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""public/music/*.mp3 の ID3 タグから曲名・アーティスト・カバー画像を取り出し、
-public/covers/ と public/playlist.json を作り直す。既存の playlist.json の曲順は維持し、新しい曲は末尾に追加する。
+"""docs/music/*.mp3 の ID3 タグから曲名・アーティスト・カバー画像を取り出し、
+docs/covers/ と docs/playlist.json を作り直す。既存の playlist.json の曲順は維持し、新しい曲は末尾に追加する。
 
 使い方（プロジェクトのフォルダで）:  python3 tools/build_playlist.py
 """
@@ -9,7 +9,7 @@ import os
 import struct
 import unicodedata
 
-ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'public')
+ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'docs')
 MUSIC = os.path.join(ROOT, 'music')
 COVERS = os.path.join(ROOT, 'covers')
 PLAYLIST = os.path.join(ROOT, 'playlist.json')
