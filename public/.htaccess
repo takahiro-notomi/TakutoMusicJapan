@@ -1,0 +1,33 @@
+# ブースBGMプレイヤー用（このフォルダにだけ効く）
+
+# フォルダの中身一覧を表示させない
+Options -Indexes
+
+# 検索エンジンに載せない
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>
+
+# MIME タイプ
+AddType audio/mpeg .mp3
+AddType application/json .json
+AddType text/javascript .js
+
+<IfModule mod_headers.c>
+  # Service Worker とページは常に最新を確認させる（更新が反映されないのを防ぐ）
+  <FilesMatch "^(sw\.js|index\.html|playlist\.json)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # 音源・カバー画像は変わらないので長めにキャッシュ
+  <FilesMatch "\.(mp3|jpg|png|webp)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
+
+# ---- もしパスワードをかけたくなったら（Basic認証） ----
+# 1. サーバーのコントロールパネルで .htpasswd を作る（公開フォルダの外に置く）
+# 2. 下の4行の先頭の # を外し、AuthUserFile をそのフルパスに書き換える
+# AuthType Basic
+# AuthName "Booth BGM"
+# AuthUserFile /home/yourname/.htpasswd
+# Require valid-user

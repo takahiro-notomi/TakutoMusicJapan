@@ -1,0 +1,89 @@
+{
+  "title": "2026 fes E企画 テーマソング",
+  "tracks": [
+    {
+      "file": "music/01.mp3",
+      "title": "ねんにいちどのお祭り (Edit)",
+      "artist": "takuto3_1",
+      "cover": "covers/01.jpg"
+    },
+    {
+      "file": "music/02.mp3",
+      "title": "ひかりのパレード",
+      "artist": "takuto3_1",
+      "cover": "covers/02.jpg"
+    },
+    {
+      "file": "music/03.mp3",
+      "title": "もりのおまつり",
+      "artist": "takuto3_1",
+      "cover": "covers/03.jpg"
+    },
+    {
+      "file": "music/04.mp3",
+      "title": "もりのちいさなパレード",
+      "artist": "takuto3_1",
+      "cover": "covers/04.jpg"
+    },
+    {
+      "file": "music/05.mp3",
+      "title": "アロハ　風にのせて",
+      "artist": "takuto3_1",
+      "cover": "covers/05.jpg"
+    },
+    {
+      "file": "music/06.mp3",
+      "title": "ポケットに虹を",
+      "artist": "takuto3_1",
+      "cover": "covers/06.jpg"
+    },
+    {
+      "file": "music/07.mp3",
+      "title": "木漏れ日の街へ",
+      "artist": "takuto3_1",
+      "cover": "covers/07.jpg"
+    },
+    {
+      "file": "music/08.mp3",
+      "title": "森のお祭り (Edit)",
+      "artist": "takuto3_1",
+      "cover": "covers/08.jpg"
+    },
+    {
+      "file": "music/09.mp3",
+      "title": "森のまんなか",
+      "artist": "takuto3_1",
+      "cover": "covers/09.jpg"
+    },
+    {
+      "file": "music/10.mp3",
+      "title": "森のベルが鳴る日",
+      "artist": "takuto3_1",
+      "cover": "covers/10.jpg"
+    },
+    {
+      "file": "music/11.mp3",
+      "title": "森の向こうへ届くまで",
+      "artist": "takuto3_1",
+      "cover": "covers/11.jpg"
+    },
+    {
+      "file": "music/12.mp3",
+      "title": "森の商店街へようこそ (Edit)",
+      "artist": "takuto3_1",
+      "cover": "covers/12.jpg"
+    },
+    {
+      "file": "music/13.mp3",
+      "title": "音のなるほうへ",
+      "artist": "takuto3_1",
+      "cover": "covers/13.jpg"
+    },
+    {
+      "file": "music/14.mp3",
+      "title": "風にまかせて",
+      "artist": "takuto3_1",
+      "cover": "covers/14.jpg"
+    }
+  ]
+}
